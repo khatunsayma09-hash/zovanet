@@ -1,0 +1,369 @@
+@import 'tailwindcss' source('../');
+
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+body {
+  @apply m-0;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+:root {
+  --font-body:
+    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: var(--font-body);
+  --content-width: 72rem;
+  --reading-width: 42rem;
+  --background: #f8fafe;
+  --foreground: #1a2138;
+  --card: #ffffff;
+  --card-foreground: #1a2138;
+  --popover: #ffffff;
+  --popover-foreground: #1a2138;
+  --primary: #1e88e5;
+  --primary-foreground: #ffffff;
+  --primary-dark: #1565c0;
+  --primary-soft: #e3f2fd;
+  --secondary: #eef3fb;
+  --secondary-foreground: #1a2138;
+  --muted: #f1f4f9;
+  --muted-foreground: #6b7a8f;
+  --accent: #e3f2fd;
+  --accent-foreground: #1565c0;
+  --coral: #ff6b6b;
+  --success: #4caf50;
+  --destructive: #f44336;
+  --destructive-foreground: #ffffff;
+  --border: #e9ecf3;
+  --input: #e9ecf3;
+  --ring: #1e88e5;
+  --chart-1: #1e88e5;
+  --chart-2: #42a5f5;
+  --chart-3: #ff6b6b;
+  --chart-4: #4caf50;
+  --chart-5: #ff9800;
+  --radius: 0.875rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a2138;
+  --sidebar-primary: #1e88e5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e3f2fd;
+  --sidebar-accent-foreground: #1565c0;
+  --sidebar-border: #e9ecf3;
+  --sidebar-ring: #1e88e5;
+}
+
+.dark {
+  --background: #0f1420;
+  --foreground: #f0f4fa;
+  --card: #1a2132;
+  --card-foreground: #f0f4fa;
+  --popover: #1a2132;
+  --popover-foreground: #f0f4fa;
+  --primary: #3b9cf0;
+  --primary-foreground: #ffffff;
+  --primary-dark: #1e88e5;
+  --primary-soft: #1a2a4a;
+  --secondary: #222b3f;
+  --secondary-foreground: #f0f4fa;
+  --muted: #161d2c;
+  --muted-foreground: #8b9bb4;
+  --accent: #1a2a4a;
+  --accent-foreground: #90caf9;
+  --destructive: #f44336;
+  --destructive-foreground: #ffffff;
+  --border: #2a3448;
+  --input: #2a3448;
+  --ring: #3b9cf0;
+  --chart-1: #3b9cf0;
+  --chart-2: #64b5f6;
+  --chart-3: #ff6b6b;
+  --chart-4: #66bb6a;
+  --chart-5: #ffa726;
+  --sidebar: #1a2132;
+  --sidebar-foreground: #f0f4fa;
+  --sidebar-primary: #3b9cf0;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1a2a4a;
+  --sidebar-accent-foreground: #90caf9;
+  --sidebar-border: #2a3448;
+  --sidebar-ring: #3b9cf0;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+  --container-content: var(--content-width);
+  --container-reading: var(--reading-width);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-soft: var(--primary-soft);
+  --color-coral: var(--coral);
+  --color-success: var(--success);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes zova-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(30 136 229 / 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 22px rgb(30 136 229 / 0);
+  }
+}
+
+@keyframes zova-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-zova-pulse {
+  animation: zova-pulse 2s infinite;
+}
+
+.animate-zova-rise {
+  animation: zova-rise 0.2s ease;
+}
+
+@keyframes zova-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-zova-pop {
+  animation: zova-pop 0.35s ease;
+}
+
+.zova-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Official ZOVA account styling */
+.zova-official-ring {
+  background: conic-gradient(
+    from 210deg,
+    #1e88e5,
+    #7c4dff,
+    #ff6b6b,
+    #ffb300,
+    #1e88e5
+  );
+  /* Paint only an outer band, leaving the photo uncovered. */
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2.5px),
+    #000 calc(100% - 2px)
+  );
+  mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2.5px),
+    #000 calc(100% - 2px)
+  );
+}
+.zova-official-tag {
+  background: linear-gradient(120deg, #1e88e5 0%, #7c4dff 55%, #ff6b6b 100%);
+}
+
+/* Founder & CEO styling (gold) */
+.zova-founder-ring {
+  background: conic-gradient(
+    from 200deg,
+    #b8860b,
+    #ffd54f,
+    #fff3c4,
+    #ffb300,
+    #b8860b
+  );
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2.5px),
+    #000 calc(100% - 2px)
+  );
+  mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2.5px),
+    #000 calc(100% - 2px)
+  );
+}
+.zova-founder-tag {
+  background: linear-gradient(120deg, #ffe082 0%, #ffc107 50%, #ffb300 100%);
+  box-shadow: inset 0 0 0 1px rgb(184 134 11 / 0.35);
+}
+.zova-founder-cover {
+  background: linear-gradient(
+    120deg,
+    #1a2138 0%,
+    #3b2a07 45%,
+    #b8860b 80%,
+    #ffc107 100%
+  );
+}
+
+/* ---------- Native app feel ---------- */
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+html:has(.zova-app),
+html:has(.zova-app) body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.zova-app {
+  touch-action: manipulation;
+}
+.zova-app :is(button, a, nav, header, img, [role='tab'], label) {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.zova-app .zova-scroll,
+.zova-app [class*='overflow-y-auto'] {
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+/* Pressed state: a soft tint on rows and buttons, like a native touch. */
+.zova-app :is(button, a, [role='button']):not(:disabled):active {
+  background-image: linear-gradient(rgb(0 0 0 / 0.05), rgb(0 0 0 / 0.05));
+}
+.dark .zova-app :is(button, a, [role='button']):not(:disabled):active {
+  background-image: linear-gradient(
+    rgb(255 255 255 / 0.06),
+    rgb(255 255 255 / 0.06)
+  );
+}
+.zova-press {
+  transition-property: transform, color, background-color, opacity;
+  transition-duration: 140ms;
+}
+.zova-press:active {
+  transform: scale(0.92);
+}
+.zova-topbar {
+  height: calc(4rem + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+}
+.zova-tabbar {
+  box-shadow: 0 -6px 24px rgb(0 0 0 / 0.04);
+}
+
+@keyframes zova-screen-in {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.zova-screen {
+  animation: zova-screen-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes zova-splash-auto-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes zova-splash-logo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.zova-splash {
+  transition: opacity 0.4s ease;
+  /* Fallback in case scripts never run. */
+  animation: zova-splash-auto-out 0.4s ease 3s forwards;
+}
+.zova-splash[data-phase='hide'] {
+  opacity: 0;
+  pointer-events: none;
+}
+.zova-splash-logo {
+  animation: zova-splash-logo-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  filter: drop-shadow(0 0 40px rgb(140 70 255 / 0.45));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zova-screen,
+  .zova-splash-logo {
+    animation: none;
+  }
+  .zova-press:active {
+    transform: none;
+  }
+}
